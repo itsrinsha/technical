@@ -12,7 +12,7 @@ const TaskTable = ({ tasks, loading, onEdit, onDelete, onView }) => {
       sorter: (a, b) => a.title.localeCompare(b.title),
       render: (text, record) => (
         <span 
-          style={{ fontWeight: 500, color: '#111827', cursor: 'pointer' }} 
+          style={{ fontWeight: 500, color: '#111111', cursor: 'pointer' }} 
           onClick={() => onView(record)}
         >
           {text}
@@ -30,8 +30,8 @@ const TaskTable = ({ tasks, loading, onEdit, onDelete, onView }) => {
       ],
       onFilter: (value, record) => record.status === value,
       render: status => {
-        let color = status === 'Completed' ? '#16A34A' : status === 'In Progress' ? '#0EA5E9' : '#6B7280';
-        return <Tag color={color} style={{ borderRadius: 12, padding: '0 8px' }}>{status}</Tag>;
+        let color = status === 'Completed' ? '#1E8E3E' : status === 'In Progress' ? '#000000' : '#6B7280';
+        return <Tag color={color} style={{ borderRadius: 12, padding: '0 8px', border: 0 }}>{status}</Tag>;
       }
     },
     {
@@ -45,8 +45,8 @@ const TaskTable = ({ tasks, loading, onEdit, onDelete, onView }) => {
       ],
       onFilter: (value, record) => record.priority === value,
       render: priority => {
-        let color = priority === 'High' ? '#DC2626' : priority === 'Medium' ? '#F59E0B' : '#16A34A';
-        return <Tag color={color} style={{ borderRadius: 12, padding: '0 8px' }}>{priority}</Tag>;
+        let color = priority === 'High' ? '#C62828' : priority === 'Medium' ? '#C58A00' : '#1E8E3E';
+        return <Tag color={color} style={{ borderRadius: 12, padding: '0 8px', border: 0 }}>{priority}</Tag>;
       }
     },
     {
@@ -65,7 +65,7 @@ const TaskTable = ({ tasks, loading, onEdit, onDelete, onView }) => {
           <Button type="text" icon={<EyeOutlined />} onClick={() => onView(record)} style={{ color: '#6B7280' }} />
           <Button type="text" icon={<EditOutlined />} onClick={() => onEdit(record)} style={{ color: '#6B7280' }} />
           <Popconfirm title="Delete Task" description="Are you sure?" onConfirm={() => onDelete(record.id)}>
-            <Button type="text" danger icon={<DeleteOutlined />} />
+            <Button type="text" danger icon={<DeleteOutlined />} style={{ color: '#C62828' }} />
           </Popconfirm>
         </Space>
       )

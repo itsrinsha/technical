@@ -30,7 +30,7 @@ const Salary = () => {
     <FadeInContainer className="page-container">
       <PageTitle title="Salary" subtitle="Compensation breakdown." />
       
-      <Card style={{ borderRadius: 12, maxWidth: 600, padding: 0 }} bodyStyle={{ padding: 0 }}>
+      <Card style={{ borderRadius: 12, maxWidth: 600, padding: 0 }} styles={{ body: { padding: 0 } }}>
         <div style={{ padding: '32px 24px', textAlign: 'center', borderBottom: '1px solid #E5E5E5', background: '#F8F8F8', borderTopLeftRadius: 12, borderTopRightRadius: 12 }}>
           <Text type="secondary" style={{ fontSize: 14, fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.05em' }}>Current Net Salary</Text>
           <Title level={2} style={{ margin: '8px 0 0 0', color: '#111111', fontSize: 48, fontWeight: 700, letterSpacing: '-0.02em' }}>${salary?.net || 5300}</Title>

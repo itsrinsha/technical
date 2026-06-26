@@ -26,7 +26,7 @@ const Schedule = () => {
     <FadeInContainer className="page-container">
       <PageTitle title="Schedule" subtitle="Temporal and shift-allocation surface." />
       
-      <Card style={{ borderRadius: 12, padding: 0 }} bodyStyle={{ padding: 0 }}>
+      <Card style={{ borderRadius: 12, padding: 0 }} styles={{ body: { padding: 0 } }}>
         <Table columns={columns} dataSource={dataSource} pagination={false} />
       </Card>
     </FadeInContainer>

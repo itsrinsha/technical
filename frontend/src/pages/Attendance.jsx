@@ -52,7 +52,7 @@ const Attendance = () => {
         </Col>
       </Row>
 
-      <Card style={{ borderRadius: 12, padding: 0 }} bodyStyle={{ padding: 0 }}>
+      <Card style={{ borderRadius: 12, padding: 0 }} styles={{ body: { padding: 0 } }}>
         <Table columns={columns} dataSource={sampleHistory} pagination={false} />
       </Card>
     </FadeInContainer>
